@@ -1,0 +1,47 @@
+A una empresa de telecomunicaciones le preocupa la cantidad de clientes que 
+abandonan su negocio de telefonía fija para los competidores de cable. 
+Necesitan entender quién se está yendo (Churn). 
+Como analista en esta empresa tienes que descubrir quién se va y por qué.
+
+Este dataset proporciona información para ayudar a predecir el comportamiento 
+para retener clientes. 
+Puede analizar todos los datos relevantes de los clientes, con el fin de desarrollar 
+programas enfocados de retención de clientes.
+
+El trabajo del primer Modulo de programacion analitica solamente es 
+la parte de preparacion de datos. 
+
+Este dataset es una modificacion, el dataset original se encuentra en:
+https://www.kaggle.com/blastchar/telco-customer-churn
+
+Nota: No usar el dataset original
+
+
+* DATOS:
+
+
+1 customerID 
+2 genderCustomer - Genero (female, male)
+3 SeniorCitizen - Si el cliente es un senior citizen o no (1, 0)
+4 Partner - Si el cliente tiene pareja o no (Yes, No)
+5 Dependents - Si el cliente tiene dependientes (hiojs, padres, hermanos, etc) o no (Yes, No)
+6 tenure - Numero de meses qeu el cliente ha estado en la empresa
+7 PhoneService - Si el cliente tiene servicio telefonico o no (Yes, No)
+8 MultipleLines - Si el cliente tiene multiple lineas telefonicas o no (Yes, No, No phone service)
+9 InternetService - Como el es provedor de internet del cliente (DSL, Fiber optic, No)
+10 OnlineSecurity - Si el cliente tiene seguridad online o no (Yes, No, No internet service)
+11 OnlineBackup - Si el cliente tiene online backup o no (Yes, No, No internet service)
+12 DeviceProtection - Si el cliente tiene proteccion de los equipos o no (Yes, No, No internet service)
+13 TechSupport - Si el cliente tiene soporte tecnico o no (Yes, No, No internet service)
+14 StreamingTV - Si el cliente tiene streaming TV o no (Yes, No, No internet service)
+15 StreamingMovies - Whether the customer has streaming movies or not (Yes, No, No internet service)
+16 Contract - Tipo de contrato que tiene el cliente (Month-to-month, One year, Two year)
+17 PaperlessBilling - Si el cliente tiene factura por papel o no (Yes, No)
+18 PaymentMethod - Metodo de pago del cliente (Electronic check, Mailed check, Bank transfer (automatic), Credit card (automatic))
+19 MonthlyCharges - El cargo en dinero mensual del cliente
+20 TotalCharges - EL valor total que debe pagar el cliente
+
+
+* DATOS DE SALIDA:
+Churn - Si el cliente se retira o no (Yes or No)
+ 
